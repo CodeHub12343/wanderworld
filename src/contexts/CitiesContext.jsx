@@ -6,7 +6,8 @@ import {
   useCallback,
 } from "react";
 
-const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:9000";
+const BASE_URL =
+  import.meta.env.VITE_API_URL || "https://wanderworld-4.onrender.com";
 
 const CitiesContext = createContext();
 
