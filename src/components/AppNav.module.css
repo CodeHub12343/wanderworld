@@ -26,3 +26,21 @@
 .nav a:global(.active) {
   background-color: var(--color-dark--0);
 }
+
+@media (max-width: 900px) {
+  .nav {
+    margin-top: 1rem;
+    margin-bottom: 1.2rem;
+  }
+  .nav ul {
+    width: 100%;
+    justify-content: center;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .nav a:link,
+  .nav a:visited {
+    padding: 0.6rem 1.2rem;
+    font-size: 1.1rem;
+  }
+}

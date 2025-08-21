@@ -5,3 +5,13 @@
   display: flex;
   position: relative;
 }
+
+@media (max-width: 900px) {
+  .app {
+    height: auto;
+    min-height: 100vh;
+    padding: 1.2rem;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+}
